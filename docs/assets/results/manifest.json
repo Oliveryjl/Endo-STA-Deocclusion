@@ -1,0 +1,533 @@
+{
+  "native": {
+    "frame18": "assets/results/native-frame-18.png",
+    "frame19": "assets/results/native-frame-19.png",
+    "frame20": "assets/results/native-frame-20.png",
+    "frame21": "assets/results/native-frame-21.png",
+    "frame22": "assets/results/native-frame-22.png",
+    "output": "assets/results/native-frame-22-output.png",
+    "input": "assets/results/native-frame-22.png",
+    "label": "Frame 22 \u00b7 native instrument occlusion"
+  },
+  "cases": [
+    {
+      "id": "case-a",
+      "label": "Case A",
+      "archive_id": "syn_0003",
+      "methods": {
+        "endosta": "assets/results/case-a-endosta.png",
+        "telea": "assets/results/case-a-telea.png",
+        "ns": "assets/results/case-a-ns.png",
+        "lama": "assets/results/case-a-lama.png"
+      },
+      "input": "assets/results/case-a-input.png",
+      "reference": "assets/results/case-a-reference.png",
+      "mask": "assets/results/case-a-mask.png"
+    },
+    {
+      "id": "case-b",
+      "label": "Case B",
+      "archive_id": "syn_0008",
+      "methods": {
+        "endosta": "assets/results/case-b-endosta.png",
+        "telea": "assets/results/case-b-telea.png",
+        "ns": "assets/results/case-b-ns.png",
+        "lama": "assets/results/case-b-lama.png"
+      },
+      "input": "assets/results/case-b-input.png",
+      "reference": "assets/results/case-b-reference.png",
+      "mask": "assets/results/case-b-mask.png"
+    },
+    {
+      "id": "case-c",
+      "label": "Case C",
+      "archive_id": "syn_0010",
+      "methods": {
+        "endosta": "assets/results/case-c-endosta.png",
+        "telea": "assets/results/case-c-telea.png",
+        "ns": "assets/results/case-c-ns.png",
+        "lama": "assets/results/case-c-lama.png"
+      },
+      "input": "assets/results/case-c-input.png",
+      "reference": "assets/results/case-c-reference.png",
+      "mask": "assets/results/case-c-mask.png"
+    },
+    {
+      "id": "case-d",
+      "label": "Case D",
+      "archive_id": "syn_0017",
+      "methods": {
+        "endosta": "assets/results/case-d-endosta.png",
+        "telea": "assets/results/case-d-telea.png",
+        "ns": "assets/results/case-d-ns.png",
+        "lama": "assets/results/case-d-lama.png"
+      },
+      "input": "assets/results/case-d-input.png",
+      "reference": "assets/results/case-d-reference.png",
+      "mask": "assets/results/case-d-mask.png"
+    },
+    {
+      "id": "case-e",
+      "label": "Case E",
+      "archive_id": "syn_0025",
+      "methods": {
+        "endosta": "assets/results/case-e-endosta.png",
+        "telea": "assets/results/case-e-telea.png",
+        "ns": "assets/results/case-e-ns.png",
+        "lama": "assets/results/case-e-lama.png"
+      },
+      "input": "assets/results/case-e-input.png",
+      "reference": "assets/results/case-e-reference.png",
+      "mask": "assets/results/case-e-mask.png"
+    },
+    {
+      "id": "case-f",
+      "label": "Case F",
+      "archive_id": "syn_0047",
+      "methods": {
+        "endosta": "assets/results/case-f-endosta.png",
+        "telea": "assets/results/case-f-telea.png",
+        "ns": "assets/results/case-f-ns.png",
+        "lama": "assets/results/case-f-lama.png"
+      },
+      "input": "assets/results/case-f-input.png",
+      "reference": "assets/results/case-f-reference.png",
+      "mask": "assets/results/case-f-mask.png"
+    }
+  ],
+  "files": [
+    {
+      "asset": "assets/results/native-frame-18.png",
+      "sha256": "f3a13e6b223a5de6c63a65f5e88c3d91907856cd431dfad751bda07873980628",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "native observation"
+    },
+    {
+      "asset": "assets/results/native-frame-19.png",
+      "sha256": "ca3707e32a1272121f05739d1fe35e4fe207890e8603aa48400117e351aef1af",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "native observation"
+    },
+    {
+      "asset": "assets/results/native-frame-20.png",
+      "sha256": "d2baa1d0631bc8e5d976fbeada7af6c7c60e0f682b01ca9b71378715b005a27c",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "native observation"
+    },
+    {
+      "asset": "assets/results/native-frame-21.png",
+      "sha256": "eff90a50b980a116d8c204e59bbb18e06e80db1bc7005f6b64b2a990821c80ed",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "native observation"
+    },
+    {
+      "asset": "assets/results/native-frame-22.png",
+      "sha256": "32af2c4b3fe878f5d5d6a3dc431b56cb86c62475dad1ac732ee4ad209a0999b5",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "native observation"
+    },
+    {
+      "asset": "assets/results/native-frame-22-output.png",
+      "sha256": "8c96aa60bee70c5d1b98d448a220857e53d222ac3f8cf87f099fc9d8d53db896",
+      "dimensions": [
+        640,
+        480
+      ],
+      "role": "archived native-occlusion output"
+    },
+    {
+      "asset": "assets/results/case-a-input.png",
+      "sha256": "b688b121ac8bfb62938c6e43211aac88db16db3cab2e0c35f275eeca3832fc9f",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-a-reference.png",
+      "sha256": "88d6f0aa995c391c14bc2fc2930b0a012aeb4cd85cf52d21ed83b108d8392010",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-a-mask.png",
+      "sha256": "c9e11088ea8a868ca681a107f2f15840c45b8a5ae463150d81bdd72e0f612063",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-a-endosta.png",
+      "sha256": "90f06a6a8fb7d4d6ac7a9d5f28630597a150e3a69d311c8a26555d9afc01f3c0",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-a-telea.png",
+      "sha256": "26a0454d121eb53a1e3aee91a798965162198123f13c18ca59ae059ad9eb94d8",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-a-ns.png",
+      "sha256": "e596de549b6f061c63fd1c5d726063e4a2db257a3ba5fb5ff5d0564f2e3e8573",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-a-lama.png",
+      "sha256": "9dfe54950ecae7064616f8577b8b26a8e26634d100d66dd71e315a3d96b8e62a",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    },
+    {
+      "asset": "assets/results/case-b-input.png",
+      "sha256": "6fcd6253a2172066e2faa23507ab97957e257d6619d7d791fb7118fd840c1b06",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-b-reference.png",
+      "sha256": "84dd4a4cf0ce0a61dddba5e9d163d252e9556360afc6ba132b606c3f8fd7ef72",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-b-mask.png",
+      "sha256": "7d2783dbc6ffe7b666b4395944df7a2d99fd5d9ad58729e8ed9feb900544ae4f",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-b-endosta.png",
+      "sha256": "ac95fa2f89eccd6b938abadfe5539edf9de3b4b4c990eae32b1cb69c64a85882",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-b-telea.png",
+      "sha256": "a6800348d12a0f2b1d60b2a8599428b91c15a75bcedcc5a12919a6bab68f703c",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-b-ns.png",
+      "sha256": "38db9ee11e48576878bb936db5b6311be1cc23a4b3b95f7ee54ff3857135a811",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-b-lama.png",
+      "sha256": "26ea58aa2f87f0fddb54f2cef04b45b8eb17c76b4ae667692836b84b6a3d8c67",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    },
+    {
+      "asset": "assets/results/case-c-input.png",
+      "sha256": "bd5273e1a99d06d3cebbb374ddf57b43404f44fd495c22d11076f0c70189c188",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-c-reference.png",
+      "sha256": "0f8b11d56366da7700892d54064b4ffc6d0f081596ef0e9a4697e53820eb5027",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-c-mask.png",
+      "sha256": "a9591c0ee478c3567a170c2e8e93e05f94379d3bce0fed89041ca2e4226081ed",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-c-endosta.png",
+      "sha256": "1138193ee945177936ac1b914f98f183291cf17e96244cb93e3f9d0fd6882949",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-c-telea.png",
+      "sha256": "dc36c1f4ba33568ba1fca4b65aa802f720e2e74e6ac47eaa20f2ac4ed8a0a469",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-c-ns.png",
+      "sha256": "bf6a6b41255c46609ae614bbe48f93937a1b0cd1c29607af00449c9d408b173c",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-c-lama.png",
+      "sha256": "d8cefa617269263c5e22f59922769c9048e3b92b6565810a04a7030a5da9398f",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    },
+    {
+      "asset": "assets/results/case-d-input.png",
+      "sha256": "e320a661b0e5693162a1cd2a5a29f81710ae2042f465a71d6b0fc963f86109b4",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-d-reference.png",
+      "sha256": "38b39377734ae52062b26eb900731c4f752693b0ad5911e3be08c870689fd067",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-d-mask.png",
+      "sha256": "a9591c0ee478c3567a170c2e8e93e05f94379d3bce0fed89041ca2e4226081ed",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-d-endosta.png",
+      "sha256": "5c7a9522b0856227b8ff5c2542ab2e973e2c002dc7593647318a4b18413a631e",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-d-telea.png",
+      "sha256": "16862b3a6326fd79aa16ca623c5e6bb6e38a376b0f09e01947bd0a330cdf9c46",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-d-ns.png",
+      "sha256": "b3a42ca8201335b105bd3140e0b9423c824c9866db2ad7cf1ad2b6115363b3fb",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-d-lama.png",
+      "sha256": "840b1adc86a71e0562384fe73e1c7373e4868fe07c9afca2ae41d87f424d1714",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    },
+    {
+      "asset": "assets/results/case-e-input.png",
+      "sha256": "7cecd6a85a9405b8d2bd5b60fae8065bffbbd7cbae4834895a0080a4eb9cafcb",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-e-reference.png",
+      "sha256": "e715b62c42180ab1e352507a5fc79ae2d884d514e6be33d5531bca964b0da0f2",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-e-mask.png",
+      "sha256": "fa9a38ec7a8b754ef5b8c7d1e3d57c95b830e8a7f2f828eb07e3d8c74ed820a3",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-e-endosta.png",
+      "sha256": "4b004ea884a2c30551fd00c2d97363aaa8c84f50d7eb1a386bfb9e93671c54af",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-e-telea.png",
+      "sha256": "39e274d3100187434a13d05e5dfec1fa6e4584509e63ab87671dd847adbc6cd8",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-e-ns.png",
+      "sha256": "d4c0f92b4a687eb8444d79af85b28085dc6c956751a85e9fe720935893eee75c",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-e-lama.png",
+      "sha256": "67270fc0a0f1853058255ac2ca3cbe0ac2048e53efdbb7e495c1bf1158eb4ba2",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    },
+    {
+      "asset": "assets/results/case-f-input.png",
+      "sha256": "bc56a263ef1c969b9215858a39d203a9f7b4a7fe4eacdca1113f97b4694baec6",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired input"
+    },
+    {
+      "asset": "assets/results/case-f-reference.png",
+      "sha256": "90f600f4f0c8baab3262eaff544ef64f9ac6c9a42669cad4262f56b10e16200e",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired reference"
+    },
+    {
+      "asset": "assets/results/case-f-mask.png",
+      "sha256": "a1675ff0308cb933ed37c278f1552b2faf5c535a73a6b1d867b2259183074df9",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired mask"
+    },
+    {
+      "asset": "assets/results/case-f-endosta.png",
+      "sha256": "49afd6189129e94b4c624bdab27d3611ef8cb2f9aa05e8d9740e9f9d26eefbf9",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired endosta"
+    },
+    {
+      "asset": "assets/results/case-f-telea.png",
+      "sha256": "91febc298708d5e225359efcece8e76f74e4896e910b21ecadf6ebb919e30bc1",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired telea"
+    },
+    {
+      "asset": "assets/results/case-f-ns.png",
+      "sha256": "94564a1e6c974dca28e1e3ec01fda39e8dafb3b341d2f77362feb248160f095d",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired ns"
+    },
+    {
+      "asset": "assets/results/case-f-lama.png",
+      "sha256": "e1c598a80869b234283f79b1cea51b5101af8e7b238edf826e8c6e51dd91effb",
+      "dimensions": [
+        288,
+        288
+      ],
+      "role": "paired lama"
+    }
+  ],
+  "scope": "Archived project outputs; original image files copied byte-for-byte. Paired cases use real endoscopic backgrounds with imposed black occlusions."
+}

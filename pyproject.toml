@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endosta-portfolio"
+version = "0.1.0"
+description = "Causal de-occlusion orchestration and a privacy-safe Endo-STA portfolio"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "Pillow>=10,<14"]
+
+[project.optional-dependencies]
+opencv = ["opencv-python>=4.8,<5"]
+
+[project.scripts]
+endosta = "endosta.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
