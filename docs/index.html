@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Endo-STA: surgical-video de-occlusion, real endoscopic imagery, archived restoration results and inspectable public engineering utilities.">
+  <meta name="theme-color" content="#122a2c">
+  <title>Endo-STA — Seeing beyond the instrument</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><script src="results-data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="nav shell">
+  <a class="brand" href="#main" aria-label="Endo-STA home"><img src="assets/mark.svg" width="30" height="30" alt="">Endo<span>—</span>STA</a>
+  <nav aria-label="Main navigation"><a href="#explore">Results</a><a href="#paired">Comparisons</a><a href="#approach">Approach</a><a href="#run">Code</a></nav>
+  <span class="nav-label">RESEARCH / ENGINEERING</span>
+</div></header>
+<main id="main">
+<section class="hero"><div class="shell hero-grid">
+  <div class="hero-copy"><p class="eyebrow">COMPUTER VISION · PROJECT CASE STUDY</p>
+    <h1>Seeing beyond<br>the <em>instrument.</em></h1>
+    <p class="lead">Instrument-aware restoration with causal temporal context. Explore archived project outputs on real endoscopic imagery, from a surgical observation to a reconstructed view.</p>
+    <div class="actions"><a class="button mint" href="#explore">View real results</a><a class="text-link" href="#approach">How it works</a></div>
+    <div class="hero-meta"><span>Real endoscopic imagery</span><span>Archived model outputs</span><span>Python / PyTorch integration</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="window-bar"><span class="tiny-mark"></span><span>ENDO-STA / RESTORATION ARCHIVE</span><span>22</span></div>
+    <div class="visual-image"><img src="assets/results/native-frame-22-output.png" width="640" height="480" alt="Archived project restoration of endoscopic frame 22"><span class="image-tag">ARCHIVED RESULT</span></div>
+    <div class="filmstrip"><img src="assets/results/native-frame-18.png" width="640" height="480" alt="Observed endoscopic frame 18"><img src="assets/results/native-frame-20.png" width="640" height="480" alt="Observed endoscopic frame 20"><img src="assets/results/native-frame-21.png" width="640" height="480" alt="Observed endoscopic frame 21"><div><span>Observations</span><strong>frames 18–21</strong></div></div>
+    <p class="visual-caption">Real surgical observation and saved project output. Original image files, unchanged.</p>
+  </div>
+</div><div class="shell principle-strip"><span>THE DESIGN QUESTION</span><p>How can a video system recover useful visual continuity<br class="desktop-break"> while respecting the information available <em>now</em>?</p></div></section>
+
+<section class="section shell" id="approach">
+  <div class="section-head"><p class="eyebrow dark">THE APPROACH</p><h2>A mask is the beginning.<br>Context completes the story.</h2><p>Endo-STA brings perception and restoration into a single task formulation. The public release makes the surrounding engineering easy to inspect, while keeping the neural backend explicit.</p></div>
+  <div class="pipeline"><article><span class="step-symbol">M</span><h3>Locate the instrument</h3><p>A binary mask identifies the region to restore. This release accepts masks from your own authorized perception system.</p></article><article><span class="step-symbol">Ω</span><h3>Read the boundary</h3><p>AAME combines spatial gradients and temporal differences to select a 3 × 3, 5 × 5 or 7 × 7 expansion.</p></article><article><span class="step-symbol">T</span><h3>Keep causal context</h3><p>A bounded FIFO carries only frames already observed. The reference window is five frames; sequence resets are explicit.</p></article><article><span class="step-symbol">Ŷ</span><h3>Restore and compose</h3><p>A selected backend proposes content. Public utilities limit replacement to the expanded mask.</p></article></div>
+  <figure class="architecture"><img src="assets/pipeline.svg" width="1160" height="250" loading="lazy" alt="Current frame and externally provided mask enter AAME; past and current pairs enter a FIFO buffer, then a selected restoration backend, then mask-constrained composition."><figcaption>A new, editable schematic of the public orchestration. Neural attention remains in the separately obtained research backend.</figcaption></figure>
+</section>
+
+<section class="explore section" id="explore"><div class="shell">
+  <div class="section-head narrow"><p class="eyebrow dark">REAL OBSERVATION / ARCHIVED OUTPUT</p><h2>Less obstruction.<br>A reconstructed view.</h2><p>Move the divider across the same target frame: the original instrument-occluded observation and its saved Endo-STA project result.</p></div>
+  <div class="demo-layout"><div>
+    <div class="compare native-comparison" id="comparison" style="--split:50%">
+      <img class="base-image" src="assets/results/native-frame-22-output.png" width="640" height="480" alt="Saved Endo-STA project output for endoscopic frame 22">
+      <div class="before-image"><img src="assets/results/native-frame-22.png" width="640" height="480" alt="Original frame 22 with visible surgical instruments"></div>
+      <div class="divider" aria-hidden="true"><span>↔</span></div>
+      <span class="compare-label left">Input · frame 22</span><span class="compare-label right">Endo-STA · archive</span>
+    </div>
+    <label class="range-row" for="compare-range"><span>Compare input / result</span><input id="compare-range" type="range" min="0" max="100" value="50"><output id="compare-value">50%</output></label>
+    <p class="demo-note">Native instrument occlusion. The output is a saved project run, not the public history-copy demo. A clean reference is unavailable for this frame; reconstruction is not verified hidden anatomy.</p>
+  </div><aside class="boundary-panel">
+    <div class="archive-summary"><p class="eyebrow dark">FROM THE PROJECT ARCHIVE</p><h3>Observed. Processed. Preserved.</h3><p>The five-frame example uses observations 18–22 and the saved output for frame 22. Source files are copied byte-for-byte, with no retouching.</p><p class="archive-detail">Legacy execution path: DAEVI-based restoration. The gallery below adds controlled, paired comparisons.</p></div>
+    <p class="eyebrow dark">AAME MECHANISM EXPLAINER</p><h3>Risk changes the margin.</h3><p>This schematic slider explains the 3 / 5 / 7 rule; it does not run a model.</p>
+    <div class="mask-stage" aria-hidden="true"><div class="mask-expanded" id="mask-expanded"></div><div class="mask-raw"></div><span>raw mask + selected margin</span></div>
+    <label for="risk-range">Illustrative boundary risk ρ</label><input id="risk-range" type="range" min="0" max="100" value="25">
+    <div class="risk-output" aria-live="polite"><strong id="kernel-value">5 × 5</strong><span id="risk-value">ρ = 0.25 · medium risk</span></div>
+    <p class="micro">Thresholds: 0.18 / 0.35. The slider sets an illustrative score; the Python implementation computes it from image evidence.</p>
+  </aside></div>
+</div></section>
+
+<section class="section shell paired-section" id="paired">
+  <div class="section-head"><p class="eyebrow dark">PAIRED RESULT EXPLORER</p><h2>Same frame.<br>Four restoration paths.</h2><p>Six selected cases from the project archive. Each uses a real endoscopic background with a controlled black occlusion, a matching reference, and saved restoration outputs.</p></div>
+  <div class="case-picker" role="group" aria-label="Choose a paired case">
+    <button type="button" class="case-button" data-case="0" aria-pressed="true"><img src="assets/results/case-a-input.png" width="288" height="288" loading="lazy" alt=""><span>Case A</span></button>
+    <button type="button" class="case-button" data-case="1" aria-pressed="false"><img src="assets/results/case-b-input.png" width="288" height="288" loading="lazy" alt=""><span>Case B</span></button>
+    <button type="button" class="case-button" data-case="2" aria-pressed="false"><img src="assets/results/case-c-input.png" width="288" height="288" loading="lazy" alt=""><span>Case C</span></button>
+    <button type="button" class="case-button" data-case="3" aria-pressed="false"><img src="assets/results/case-d-input.png" width="288" height="288" loading="lazy" alt=""><span>Case D</span></button>
+    <button type="button" class="case-button" data-case="4" aria-pressed="false"><img src="assets/results/case-e-input.png" width="288" height="288" loading="lazy" alt=""><span>Case E</span></button>
+    <button type="button" class="case-button" data-case="5" aria-pressed="false"><img src="assets/results/case-f-input.png" width="288" height="288" loading="lazy" alt=""><span>Case F</span></button>
+  </div>
+  <div class="method-toolbar"><span>Compare saved outputs</span><div class="method-picker" role="group" aria-label="Choose a restoration method"><button type="button" data-method="endosta" aria-pressed="true">Endo-STA</button><button type="button" data-method="telea" aria-pressed="false">Telea</button><button type="button" data-method="ns" aria-pressed="false">NS</button><button type="button" data-method="lama" aria-pressed="false">LaMa</button></div></div>
+  <div class="paired-grid" id="paired-gallery" aria-busy="false">
+    <figure><figcaption>Masked input</figcaption><img id="paired-input" src="assets/results/case-a-input.png" width="288" height="288" loading="lazy" alt="Case A, controlled occlusion input"></figure>
+    <figure class="output-frame"><figcaption id="paired-method-label">Endo-STA · archived output</figcaption><img id="paired-output" src="assets/results/case-a-endosta.png" width="288" height="288" loading="lazy" alt="Case A, saved Endo-STA project output"></figure>
+    <figure><figcaption>Matched reference</figcaption><img id="paired-reference" src="assets/results/case-a-reference.png" width="288" height="288" loading="lazy" alt="Case A, matched unoccluded reference"></figure>
+  </div>
+  <p class="case-status" id="case-status" aria-live="polite">Case A · archive syn_0003 · all three panels share the same sample ID.</p>
+  <p class="paired-note">The project output folder is named <code>output_bitspine</code> in the archive. Endo-STA is the presentation label used here; the saved execution path uses a DAEVI backend. These are archived results, not newly rerun benchmarks. <a href="assets/results/manifest.json">Inspect the image manifest</a>.</p>
+</section>
+
+<section class="section shell" id="engineering"><div class="section-head"><p class="eyebrow dark">ENGINEERING, MADE VISIBLE</p><h2>A research idea.<br>A usable public interface.</h2><p>The portfolio focuses on inspectable components, honest backend boundaries and a small reproducible path from input to output.</p></div>
+  <div class="engineering-grid"><div class="file-tree" aria-label="Repository overview"><div class="code-bar">PUBLIC REPOSITORY</div><pre><span>endosta-portfolio/</span>
+├── src/endosta/
+│   ├── aame.py
+│   ├── pipeline.py
+│   ├── daevi.py
+│   └── metrics.py
+├── tests/
+├── docs/       <i>this page</i>
+└── guides/     <i>setup & collaboration</i></pre><div class="code-footer">Selected research visuals. No weights, full datasets or private paths.</div></div>
+  <div class="feature-list"><article><span>CAUSALITY</span><h3>Order is an interface constraint.</h3><p>Strictly increasing frame indices, a bounded history and explicit resets keep sequences separate. There is no future-frame input.</p></article><article><span>REPRODUCIBILITY</span><h3>Small enough to run and test.</h3><p>Generate original synthetic inputs, execute the baseline, inspect per-frame diagnostics and run the unit tests without clinical data or a GPU.</p></article><article><span>INTEGRATION</span><h3>Choose the backend. Know the difference.</h3><p>History-copy is a teaching baseline. Telea is optional. The DAEVI adapter requires an authorized external checkout and trusted weights; it never silently substitutes a result.</p></article></div></div>
+</section>
+
+<section class="run-section" id="run"><div class="shell run-grid"><div><p class="eyebrow">TAKE IT FURTHER</p><h2>Explore the results.<br>Inspect the engineering.</h2><p>The page shows saved research outputs. Clone the repository to run the separate, lightweight public demo and inspect the integration utilities.</p><a class="button mint" id="repo-link" href="#quickstart">View the quick start</a></div><div class="terminal" id="quickstart"><div class="terminal-title"><span>LOCAL QUICK START</span><button type="button" id="copy-command">Copy commands</button></div><pre id="commands">python -m pip install -e .
+python -m endosta demo --output outputs/demo
+python -m unittest discover -s tests -v
+python -m http.server 8000 --directory docs</pre><p id="copy-status" aria-live="polite">Run from the repository root with Python 3.10+.</p></div></div></section>
+
+<section class="shell scope section"><p class="eyebrow dark">ABOUT THIS RELEASE</p><div><h2>Research results.<br>Visible engineering.</h2><p>This portfolio combines selected Endo-STA project archive results with newly prepared public utilities. The archive gallery is distinct from the runnable history-copy teaching demo; the original jointly trained paper model and checkpoint are not bundled.</p><p>DAEVI is an independent upstream research project by Zhang and colleagues, used by the legacy execution path. Its neural source, weights and license remain separate. <a href="https://github.com/FrancisXZhang/DAEVI" target="_blank" rel="noopener noreferrer">Visit the upstream project</a>.</p><p class="micro">Research presentation, not clinical guidance. Reconstructed pixels are not verified anatomy. Research images are excluded from the code license; their source permissions must be confirmed before public release.</p></div></section>
+</main>
+<footer class="footer shell"><a class="brand" href="#main">Endo<span>—</span>STA</a><p>Causal vision / considered engineering.</p><span>PORTFOLIO EDITION · 2026</span></footer>
+</body></html>
